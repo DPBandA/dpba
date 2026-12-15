@@ -1,0 +1,37 @@
+---
+layout: jmts-layout
+title: JMTS Documentation
+description: Official documentation for the Job Management & Tracking System, including Job Management, Human Resource Management, Standards Compliance and System Management.
+permalink: /jmts-doc/
+---
+
+<main class="container blog-section dpba-jmts-doc-home">
+    <div class="row">
+        <div class="col-lg-10 mx-auto">
+            <h1>JMTS Documentation</h1>
+            <div class="hline"></div>
+
+            <p class="font-size-1-5em">
+                Welcome to the official documentation for the
+                Job Management &amp; Tracking System (JMTS).
+            </p>
+
+            <p>
+                The documentation provides information about the system's
+                functional modules, workflows and administrative features.
+                Select a module below to explore its documentation.
+            </p>
+
+            <div class="list-group mt-4">
+                {% assign sorted_docs = site.jmts-doc | sort: "order" %}
+                {% for doc in sorted_docs %}
+                <a class="list-group-item list-group-item-action"
+                   href="{{ doc.url }}">
+                    <h2>{{ doc.short_title }}</h2>
+                    <p class="mb-0">{{ doc.description }}</p>
+                </a>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</main>

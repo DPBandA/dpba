@@ -1,9 +1,11 @@
 <!doctype html>
 <html lang="en">
-    {% include head.html %}  
+    {% include head.html %}
     <body>
-        {% include header.html %}          
-        {{ content }}        
-        {% include footer.html %}       
-    </body>  
+        <div class="dpba-site">
+            {% include header.html %}
+            {{ content }}
+            {% include footer.html %}
+        </div>
+    </body>
 </html>

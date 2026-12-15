@@ -1,9 +1,11 @@
 <!doctype html>
 <html lang="en">
-    {% include head-jmts.html %}  
+    {% include head-jmts.html %}
     <body>
-        {% include header-jmts.html %}   
-        {{ content }}  
-        {% include footer-jmts.html %}
-    </body>  
+        <div class="dpba-jmts-site">
+            {% include header-jmts.html %}
+            {{ content }}
+            {% include footer-jmts.html %}
+        </div>
+    </body>
 </html>

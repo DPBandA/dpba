@@ -1,18 +1,22 @@
 <!doctype html>
 <html lang="en">
-    {% include head-jmts.html %}  
+    {% include head-jmts.html %}
     <body>
-        {% include header-jmts.html %}     
-        <div class="container blog-section font-size-1-5em">
-            <div class="row">                
-                <div class="col-lg-8">
-                    <h1>JMTS User Guide</h1>
-                    <div class="hline"></div>
-                    {{ content }}
+        <div class="dpba-jmts-site">
+            {% include header-jmts.html %}
+
+            <main class="container blog-section font-size-1-5em dpba-jmts-doc-content">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <h1>JMTS User Guide</h1>
+                        <div class="hline"></div>
+                        {{ content }}
+                    </div>
+                    {% include sidebar-jmts-doc.html %}
                 </div>
-                {% include sidebar-jmts-doc.html %}
-            </div>
-            {% include footer-jmts.html %}   
+            </main>
+
+            {% include footer-jmts.html %}
         </div>
-    </body>  
+    </body>
 </html>

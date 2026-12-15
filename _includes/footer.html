@@ -1,79 +1,110 @@
-<footer>
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path fill="#ffffff" fill-opacity="0.4"
-              d="M0,256L120,234.7C240,213,480,171,720,165.3C960,160,1200,192,1320,208L1440,224L1440,0L1320,0C1200,0,960,0,720,0C480,0,240,0,120,0L0,0Z">
-        </path>
-    </svg>
-    <section class="links container">
+<footer class="dpba-footer">
+    <div class="dpba-footer-main dpba-container">
 
-        <div class="qlinks">
-            <h2>Links</h2>
-            <ul> 
-                <a href="{{ site.url }}{{ site.baseurl }}/blog">
-                    <li>Blog</li>
-                </a>
-                <a href="{{ site.url }}{{ site.baseurl }}/contact">
-                    <li>Contact</li>
-                </a>
-                <a href="{{ site.url }}{{ site.baseurl }}">
-                    <li>Home</li>
-                </a>
+        <div class="dpba-footer-brand">
+            <a href="{{ '/' | relative_url }}"
+               class="dpba-footer-logo">
+                <img src="{{ '/assets/media/logo.png' | relative_url }}"
+                     width="48"
+                     height="48"
+                     alt="">
+                <span>{{ site.company_name }}</span>
+            </a>
+
+            <p>Engineering &amp; Technology Solutions</p>
+            <p class="dpba-footer-description">
+                Providing practical solutions to business and engineering
+                challenges through professional services and technology.
+            </p>
+        </div>
+
+        <div class="dpba-footer-group">
+            <h2>Company</h2>
+            <ul>
+                <li><a href="{{ '/about' | relative_url }}">About Us</a></li>
+                <li><a href="{{ '/contact' | relative_url }}">Contact</a></li>
+                <li><a href="{{ '/blog/' | relative_url }}">News &amp; Insights</a></li>
+                <li><a href="{{ '/privacy-policy' | relative_url }}">Privacy Policy</a></li>
+                <li><a href="{{ '/terms-and-conditions' | relative_url }}">Terms &amp; Conditions</a></li>
             </ul>
         </div>
 
-        <div class="qlinks">
-            <h2>Associates</h2>
+        <div class="dpba-footer-group">
+            <h2>Engineering</h2>
             <ul>
-                <a href="https://adassa.com.jm/" target="_blank">
-                    <li>AES, Inc.</li>
-                </a>
-                <a href="{{site.github_link }}" target="_blank">
-                    <li>GitHub</li>
-                </a>
-            </ul>    
-        </div>
-
-        <div class="lglinks">
-            <h2>Legal</h2>
-            <ul>
-                <a href="{{ site.url }}{{ site.baseurl }}/privacy-policy">
-                    <li>Privacy Policy</li>
-                </a>
-                <a href="{{ site.url }}{{ site.baseurl }}/terms-and-conditions">
-                    <li>Terms & Conditions</li>
-                </a>
+                <li><a href="{{ '/metrology-and-testing' | relative_url }}">Metrology &amp; Testing</a></li>
+                <li><a href="{{ '/product-development' | relative_url }}">Product Development</a></li>
             </ul>
         </div>
 
-        <div class="social">
-            <h2>Social</h2>
+        <div class="dpba-footer-group">
+            <h2>Technology</h2>
             <ul>
-                {% if site.twitter_link %}
-                <a href="{{ site.twitter_link }}" target="_blank" rel="noopener noreferrer">
-                    <li><i class="bi bi-twitter"></i>Twitter (X)</li>
-                </a>
-                {% endif %}
+                <li><a href="{{ '/jmts/' | relative_url }}">JMTS</a></li>
+                <li><a href="{{ '/web-application-development' | relative_url }}">Web Application Development</a></li>
+                <li><a href="{{ '/mobile-application-development' | relative_url }}">Mobile Application Development</a></li>
+            </ul>
+        </div>
+
+        <div class="dpba-footer-group">
+            <h2>Connect</h2>
+            <ul>
+                <li>
+                    <a href="mailto:{{ site.company_email }}">
+                        {{ site.company_email }}
+                    </a>
+                </li>
 
                 {% if site.linkedin_link %}
-                <a href="{{ site.linkedin_link }}" target="_blank" rel="noopener noreferrer">
-                    <li><i class="bi bi-linkedin"></i> LinkedIn</li>
-                </a> 
+                <li>
+                    <a href="{{ site.linkedin_link }}"
+                       target="_blank"
+                       rel="noopener noreferrer">LinkedIn</a>
+                </li>
                 {% endif %}
+
+                {% if site.github_link %}
+                <li>
+                    <a href="{{ site.github_link }}"
+                       target="_blank"
+                       rel="noopener noreferrer">GitHub</a>
+                </li>
+                {% endif %}
+
+                <li>
+                    <a href="https://adassa.com.jm/"
+                       target="_blank"
+                       rel="noopener noreferrer">ADASSA</a>
+                </li>
             </ul>
         </div>
 
-    </section>
-    <section class="container">
-        <a href="/"><li>© {{ site.time | date: '%Y' }} {{ site.company_name }}</li></a>
-    </section>
+    </div>
+
+    <div class="dpba-footer-bottom">
+        <div class="dpba-container">
+            <p>
+                &copy; {{ site.time | date: '%Y' }}
+                {{ site.company_name }} All rights reserved.
+            </p>
+        </div>
+    </div>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
-<script src="/assets/js/main.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+        crossorigin="anonymous"></script>
+
+<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+
 <script>
 if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('{{ "/service-worker.js" | relative_url }}')
-            .then(() => console.log("PWA: Service Worker registered"))
-            .catch(err => console.error("PWA: registration failed", err));
+        .then(() => console.log("PWA: Service Worker registered"))
+        .catch(err => console.error("PWA: registration failed", err));
 }
 </script>

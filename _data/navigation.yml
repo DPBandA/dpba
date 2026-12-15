@@ -1,0 +1,28 @@
+main:
+  - label: Home
+    url: /
+
+  - label: About Us
+    url: /about
+
+  - label: Engineering Services
+    children:
+      - label: Metrology & Testing
+        url: /metrology-and-testing
+      - label: Product Development
+        url: /product-development
+
+  - label: Software Solutions
+    children:
+      - label: Job Management & Tracking System (JMTS)
+        url: /jmts/
+      - label: Web Application Development
+        url: /web-application-development
+      - label: Mobile Application Development
+        url: /mobile-application-development
+
+  - label: News & Insights
+    url: /blog/
+
+  - label: Contact
+    url: /contact

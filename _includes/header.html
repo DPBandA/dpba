@@ -1,57 +1,84 @@
-<header>
+<header class="dpba-site-header">
+    <nav class="dpba-nav dpba-wide-container" aria-label="Main navigation">
 
-    <nav class="navbar navbar-expand-lg navbar-light bg-transparent custom-navbar container">
-        <a class="navbar-brand" href="{{ site.url }}{{ site.baseurl }}/">
-            <img src="/assets/media/logo.png" 
-                 width="30" height="30"
-                 class="d-inline-block align-top ml-4 mr-2" 
-                 alt="DPB&amp;A Logo">
+        <a class="dpba-brand"
+           href="{{ '/' | relative_url }}"
+           aria-label="{{ site.company_name }} home">
 
-            <span class="font-size-1-5em">
-                D P Bennett &amp; Associates
+            <img src="{{ '/assets/media/logo.png' | relative_url }}"
+                 width="44"
+                 height="44"
+                 alt="">
+
+            <span class="dpba-brand-text">
+                <span class="dpba-brand-name">D P Bennett &amp; Associates</span>
+                <span class="dpba-brand-subtitle">Engineering &amp; Technology Solutions</span>
             </span>
         </a>
-        <button class="navbar-toggler mr-4" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+
+        <button class="dpba-nav-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="dpba-primary-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
         </button>
 
-        <div class="collapse navbar-collapse mr-4 ml-4" 
-             id="navbarSupportedContent">
+        <div class="dpba-primary-navigation" id="dpba-primary-navigation">
+            <ul class="dpba-nav-list">
+                {% for item in site.data.navigation.main %}
+                    {% assign item_is_current = false %}
+                    {% assign child_is_current = false %}
 
-            <hr/>
+                    {% if item.url and page.url == item.url %}
+                        {% assign item_is_current = true %}
+                    {% endif %}
 
-            <ul class="navbar-nav ml-auto">
+                    {% if item.children %}
+                        {% for child in item.children %}
+                            {% if page.url == child.url %}
+                                {% assign child_is_current = true %}
+                            {% endif %}
+                        {% endfor %}
+                    {% endif %}
 
-                <li class="nav-item font-size-1-5em margin-right-1rem">
-                    <a class="nav-link" href="{{ site.url }}{{ site.baseurl }}/about">About</a>
-                </li>
+                    <li class="dpba-nav-item{% if item.children %} dpba-has-dropdown{% endif %}">
+                        {% if item.children %}
+                            <details class="dpba-dropdown"
+                                     {% if child_is_current %}open{% endif %}>
+                                <summary class="{% if child_is_current %}is-active{% endif %}">
+                                    {{ item.label | escape }}
+                                </summary>
 
-                <li class="nav-item dropdown font-size-1-5em mr-4">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-expanded="false">
-                        Support
-                    </a>
-                    <div class="dropdown-menu" style="border: 0;">
-                        <a class="dropdown-item font-size-1-5em" href="{{ site.url }}{{ site.baseurl }}/contact">
-                            Contact
-                        </a>
-                        <div class="dropdown-divider"></div>
-                        <a class="dropdown-item font-size-1-5em" href="{{ site.url }}{{ site.baseurl }}/jmts-user-guide">
-                            JMTS User Guide
-                        </a>
-                    </div>
-                </li>
-
-                <li class="nav-item font-size-1-5em mr-4">
-                    <a class="nav-link" href="{{ site.url }}{{ site.baseurl }}/blog">Blog</a>
-                </li>
-                
-                <li class="nav-item font-size-1-5em">
-                    <a class="nav-link" href="{{ site.url }}{{ site.baseurl }}/contact">Contact</a>
-                </li>
-
+                                <ul class="dpba-dropdown-menu">
+                                    {% for child in item.children %}
+                                        <li>
+                                            <a href="{{ child.url | relative_url }}"
+                                               {% if page.url == child.url %}
+                                                   class="is-active"
+                                                   aria-current="page"
+                                               {% endif %}>
+                                                {{ child.label | escape }}
+                                            </a>
+                                        </li>
+                                    {% endfor %}
+                                </ul>
+                            </details>
+                        {% else %}
+                            <a href="{{ item.url | relative_url }}"
+                               {% if item_is_current %}
+                                   class="is-active"
+                                   aria-current="page"
+                               {% endif %}>
+                                {{ item.label | escape }}
+                            </a>
+                        {% endif %}
+                    </li>
+                {% endfor %}
             </ul>
-
         </div>
-    </nav>
 
+    </nav>
 </header>

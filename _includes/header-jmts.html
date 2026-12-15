@@ -1,58 +1,73 @@
-<header>
-
-    <nav class="navbar navbar-expand-lg navbar-light bg-transparent custom-navbar container">
-        <a class="navbar-brand" href="{{ site.url }}{{ site.jmtsurl }}/">
-            <img src="/assets/media/jmts/JMTSLogo.svg" 
-                 width="30" height="30"
-                 class="d-inline-block align-top ml-4 mr-2" 
+<header class="dpba-jmts-header">
+    <nav class="navbar navbar-expand-lg navbar-light dpba-jmts-navbar container">
+        <a class="navbar-brand dpba-jmts-brand"
+           href="{{ site.url }}{{ site.jmtsurl }}/">
+            <img src="/assets/media/jmts/JMTSLogo.svg"
+                 width="42"
+                 height="42"
+                 class="d-inline-block align-middle"
                  alt="JMTS">
 
-            <span class="font-size-1em">
-                Job Management & Tracking System
-            </span>            
-
+            <span>Job Management &amp; Tracking System</span>
         </a>
-        <button class="navbar-toggler mr-4" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+
+        <button class="navbar-toggler"
+                type="button"
+                data-toggle="collapse"
+                data-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
 
-        <div class="collapse navbar-collapse mr-4  ml-4" 
+        <div class="collapse navbar-collapse dpba-jmts-navbar-collapse"
              id="navbarSupportedContent">
-
-            <hr/>
-
             <ul class="navbar-nav ml-auto">
-
-                <li class="nav-item font-size-1-5em margin-right-1rem">
-                    <a class="nav-link" href="{{ site.url }}{{ site.baseurl }}/jmts-about">About</a>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="{{ site.url }}{{ site.baseurl }}/jmts-about">
+                        About
+                    </a>
                 </li>
 
-                <li class="nav-item dropdown font-size-1-5em mr-4">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-expanded="false">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-toggle="dropdown"
+                       aria-haspopup="true"
+                       aria-expanded="false">
                         Support
                     </a>
-                    <div class="dropdown-menu" style="border: 0;">
-                        <a class="dropdown-item font-size-1-5em" href="{{ site.url }}{{ site.baseurl }}/contact">
+
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item"
+                           href="{{ site.url }}{{ site.baseurl }}/contact">
                             Contact
                         </a>
                         <div class="dropdown-divider"></div>
-                        <a class="dropdown-item font-size-1-5em" href="{{ site.url }}{{ site.baseurl }}/jmts-user-guide">
-                            JMTS User Guide
+                        <a class="dropdown-item"
+                           href="{{ site.url }}{{ site.baseurl }}/jmts-doc/">
+                            JMTS Documentation
                         </a>
                     </div>
                 </li>
 
-                <li class="nav-item font-size-1-5em mr-4">
-                    <a class="nav-link" href="{{ site.url }}{{ site.baseurl }}/blog">Blog</a>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="{{ site.url }}{{ site.baseurl }}/blog">
+                        Blog
+                    </a>
                 </li>
 
-                <li class="nav-item font-size-1-5em">
-                    <a class="nav-link" href="{{ site.url }}{{ site.baseurl }}/contact">Contact</a>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="{{ site.url }}{{ site.baseurl }}/contact">
+                        Contact
+                    </a>
                 </li>
-
             </ul>
-
         </div>
     </nav>
-
 </header>

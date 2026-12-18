@@ -16,8 +16,8 @@ main:
     children:
       - label: Job Management & Tracking System (JMTS)
         url: /jmts/
-      - label: Website & Web Application Development
-        url: /web-application-development
+      - label: Website & Software Solutions
+        url: /web-solutions
       - label: Mobile Application Development
         url: /mobile-application-development
 

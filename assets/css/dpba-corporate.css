@@ -54,6 +54,18 @@
     color: var(--dpba-blue-hover);
 }
 
+/* Homepage and other link-based buttons */
+.dpba-site a.btn,
+.dpba-site a.btn:visited {
+    color: #ffffff;
+}
+
+.dpba-site a.btn:hover,
+.dpba-site a.btn:focus,
+.dpba-site a.btn:active {
+    color: #ffffff;
+}
+
 .dpba-site img {
     max-width: 100%;
     height: auto;

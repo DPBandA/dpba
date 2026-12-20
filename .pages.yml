@@ -1,0 +1,64 @@
+
+media:
+  - name: blog-images
+    label: Blog Images
+    input: assets/media/blog
+    output: /assets/media/blog
+    categories:
+      - image
+    rename: safe
+    
+content:
+  - name: order-management
+    label: Order Management Articles
+    type: collection
+    path: _posts/order
+    filename: '{year}-{month}-{day}-{primary}.html'
+
+    view:
+      primary: title
+      fields:
+        - title
+        - date
+        - author
+        - categories
+      sort:
+        - date
+      default:
+        sort: date
+        order: desc
+
+    fields:
+      - name: layout
+        type: string
+        default: post-layout
+
+      - name: author
+        type: string
+
+      - name: title
+        type: string
+        required: true
+
+      - name: description
+        type: text
+
+      - name: date
+        type: date
+
+      - name: categories
+        type: string
+        list: true
+
+      - name: img
+        type: string
+
+      - name: thumb
+        type: string
+
+      - name: body
+        type: rich-text
+        options:
+          format: html
+          media: blog-images
+          path: jmts

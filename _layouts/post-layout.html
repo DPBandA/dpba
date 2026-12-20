@@ -10,7 +10,7 @@
                 <article class="dpba-blog-post-content">
                     <h1>{{ page.title }}</h1>
                     <div class="dpba-blog-post-divider"></div>
-                    {{ content }}
+                    {{ content | replace: '<p>---!more!---</p>', '' | replace: '<!--more-->', '' }}
                 </article>
 
                 <aside class="dpba-blog-sidebar">

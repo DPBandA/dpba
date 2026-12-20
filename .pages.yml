@@ -1,4 +1,13 @@
 
+media:
+  - name: blog-images
+    label: Blog Images
+    input: assets/media/blog
+    output: /assets/media/blog
+    categories:
+      - image
+    rename: safe
+    
 content:
   - name: order-management
     label: Order Management Articles

@@ -43,6 +43,9 @@ content:
       - name: description
         type: text
 
+      - name: excerpt_separator
+        type: string
+
       - name: date
         type: date
 

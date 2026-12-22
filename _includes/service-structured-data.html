@@ -1,0 +1,25 @@
+{% if page.service_name and page.service_description %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "{{ page.url | absolute_url }}#service",
+  "name": {{ page.service_name | jsonify }},
+  "description": {{ page.service_description | jsonify }},
+  "url": "{{ page.url | absolute_url }}",
+  "provider": {
+    "@id": "{{ '/' | absolute_url }}#organization"
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Jamaica"
+    },
+    {
+      "@type": "Place",
+      "name": "Caribbean"
+    }
+  ]
+}
+</script>
+{% endif %}

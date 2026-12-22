@@ -1,0 +1,16 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "{{ '/jmts/' | absolute_url }}#software",
+  "name": "Job Management & Tracking System (JMTS)",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web browser",
+  "softwareVersion": "6.0",
+  "description": {{ page.description | jsonify }},
+  "url": "{{ '/jmts/' | absolute_url }}",
+  "publisher": {
+    "@id": "{{ '/' | absolute_url }}#organization"
+  }
+}
+</script>

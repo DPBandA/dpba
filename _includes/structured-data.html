@@ -1,0 +1,34 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ '/' | absolute_url }}#organization",
+      "name": "D P Bennett & Associates Ltd.",
+      "alternateName": "DPB&A",
+      "url": "{{ '/' | absolute_url }}",
+      "email": "{{ site.company_email }}",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kingston",
+        "addressCountry": "JM"
+      },
+      "sameAs": [
+        "{{ site.linkedin_link }}",
+        "{{ site.github_link }}"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ '/' | absolute_url }}#website",
+      "url": "{{ '/' | absolute_url }}",
+      "name": "D P Bennett & Associates",
+      "publisher": {
+        "@id": "{{ '/' | absolute_url }}#organization"
+      },
+      "inLanguage": "en-JM"
+    }
+  ]
+}
+</script>

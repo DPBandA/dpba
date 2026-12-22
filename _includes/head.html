@@ -9,12 +9,16 @@
     {% endif %}
     <meta name="description" content="{{ page.description }}">    
     <meta property="og:title" content="{{ page.title | escape }}">
+    {% if page.layout == "post-layout" %}
     <meta property="og:type" content="article">
+    {% else %}
+    <meta property="og:type" content="website">
+    {% endif %}
+    <meta property="og:locale" content="en_JM">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
     <meta property="og:image" content="{{ page.image | absolute_url }}">
     <meta property="og:description" content="{{ page.description | escape }}">
     <meta property="og:site_name" content="{{ site.title }}">
-    <meta property="fb:app_id" content="2253948921630190">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ page.title | escape }}">
     <meta name="twitter:description" content="{{ page.description | escape }}">
@@ -152,4 +156,9 @@
         gtag('js', new Date());
         gtag('config', 'G-FD8P1GKV0Z');
     </script>
+    {% unless page.permalink == "/404" %}
+    {% include structured-data.html %}
+    {% include service-structured-data.html %}
+    {% endunless %}
+
 </head>

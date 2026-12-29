@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="title desc">
+<title id="title">DAX — Think. Build. Transform.</title>
+<desc id="desc">Geometric D and X monogram with DAX wordmark.</desc>
+<rect width="900" height="250" fill="#152C49"/>
+<g transform="translate(28 34)">
+  <path d="M12 0 H93 C166 0 166 182 93 182 H12 Z M49 38 V144 H91 C132 144 132 38 91 38 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+  <path d="M43 158 L142 31 L171 31 L72 158 Z" fill="#2878E5"/>
+  <path d="M110 158 L151 106 L192 158 Z" fill="#176B65"/>
+</g>
+<text x="255" y="145" font-family="Inter, Arial, sans-serif" font-size="142" font-weight="800" letter-spacing="-7" fill="#FFFFFF">DAX</text>
+<text x="263" y="193" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="0.2" fill="#FFFFFF">Think. Build. Transform.</text>
+</svg>

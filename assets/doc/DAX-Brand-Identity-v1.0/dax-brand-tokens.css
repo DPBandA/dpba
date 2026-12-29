@@ -1,0 +1,11 @@
+/* DAX Brand Identity v1.0 — working specification */
+:root {
+  --dax-midnight-navy: #152C49;
+  --dax-electric-blue: #2878E5;
+  --dax-innovation-teal: #176B65;
+  --dax-silver: #C5CDD6;
+  --dax-graphite: #252B33;
+  --dax-white: #FFFFFF;
+  --dax-font-ui: "Inter", Arial, sans-serif;
+  --dax-font-code: "JetBrains Mono", monospace;
+}

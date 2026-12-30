@@ -12,8 +12,10 @@ description: This is the D P Bennett & Associates Ltd. blog that contains inform
 
         <!-- BLOG POSTS LIST -->
         <div class="col-lg-8 mt-4">
+            <p id="blog-search-status" role="status" aria-live="polite" hidden></p>
 
             {% for post in site.posts %}
+            <div class="blog-post-item" data-post-url="{{ post.url | escape }}">
             <!-- Blog Post -->
             <a href="{{ post.url | prepend: site.baseurl }}">
                 <img class="img-fluid mb-3 post-feature-image" 
@@ -29,6 +31,7 @@ description: This is the D P Bennett & Associates Ltd. blog that contains inform
             <div class="hline"></div>
 
             <div class="spacing"></div>
+            </div><!-- /.blog-post-item -->
             {% endfor %}
 
         </div><!--/col-lg-8 -->

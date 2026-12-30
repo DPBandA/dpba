@@ -1,20 +1,45 @@
 ---
 layout: default-layout
-title: Popular blog categories of D P Bennett & Associates Ltd.
+title: Business and Technology Articles | DPB&A
 permalink: /category/
-description: The popular blog categories of the D P Bennett & Associates Ltd. that contain informative posts for your business needs.
+description: Explore DPB&A articles on order management software, business operations, order processing, inventory management and practical technology solutions for organisations.
 ---
 
-<div class="container  blog-section font-size-1-5em">
-    <h1 class="form-title">Categories</h1>
+<div class="container blog-section font-size-1-5em">
+    <h1 class="form-title">Business and Technology Articles</h1>
+
+    <p>
+        Explore practical articles from D P Bennett &amp; Associates Ltd.
+        covering business operations, software and technology. These
+        resources explain relevant concepts, explore useful software
+        capabilities and help businesses and organisations make more
+        informed technology decisions.
+    </p>
+
+    <p>
+        Browse the topics below to find articles relevant to your
+        organisation and its operational needs.
+    </p>
 
     <div class="row">
         <div class="col-lg-8 dpba-category-posts">
             <!-- BLOG POSTS LIST -->
             {% for category in site.categories %}
+
+            {% if category.first == "Order Management" %}
+            <p>
+                Order management software helps businesses coordinate
+                customer orders, inventory, processing and fulfilment.
+                The articles in this collection examine essential and
+                advanced software features and the potential operational
+                benefits of using an appropriate order management system.
+            </p>
+            {% endif %}
+
             <a class="anchor" id="{{ category.first }}"></a>
             <h4>{{ category.first }}</h4>
             <div class="hline"></div>
+
             <ul class="popular-posts">
                 {% for post in site.categories[category.first] %}
                 <li>
@@ -23,9 +48,9 @@ description: The popular blog categories of the D P Bennett & Associates Ltd. th
                     <br/>
                     <em>{{ post.description }}</em>
                 </li>
-
                 {% endfor %}
             </ul>
+
             {% endfor %}
         </div><!--/col-lg-8 -->
 

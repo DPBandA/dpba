@@ -305,6 +305,11 @@
 }
 
 
+/* JMTS ABOUT PAGE SPACING */
+.dpba-jmts-site main.dpba-jmts-about {
+    padding-top: 40px;
+}
+
 /* =========================================================
    JMTS CONTENT TYPOGRAPHY
    ========================================================= */

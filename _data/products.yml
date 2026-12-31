@@ -1,9 +1,14 @@
 - name: Job Management & Tracking System (JMTS)
-  icon: bi bi-tools
-  categories: Order Management
+  short_name: JMTS 6.0
+  category: Flagship Enterprise Software
   description: >-
-    JMTS is an Enterprise Resource Planning (ERP) software that can be used by
-    organizations to manage day-to-day business activities such as costing,
-    human resource management, job management and reporting.
-  link: /jmts
-  image: assets/media/slider/engineer-3.jpg
+    JMTS is DPB&A's enterprise software product for managing organisational
+    operations, including job management, human resource management,
+    standards compliance and system administration.
+  capabilities:
+    - Job Management
+    - Human Resource Management
+    - Standards Compliance
+    - System Management
+  link: /jmts/
+  documentation_link: /jmts-doc/

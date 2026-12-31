@@ -1,14 +1,35 @@
-## Services.
----
-- title: Website, Web Application & Enterprise Software Solutions
+- group: core
+  title: Website Development
   icon: bi bi-globe
-  description: We develop professional websites, custom web applications and enterprise software solutions for businesses and organisations.
-  link: /web-solutions
-- title: Mobile Application Development
+  description: Professional, responsive websites that communicate your organisation's services, products and identity.
+  link: /web-solutions/
+
+- group: core
+  title: Web Application Development
+  icon: bi bi-window
+  description: Custom applications for business processes, online data collection, information management and operational workflows.
+  link: /web-solutions/
+
+- group: core
+  title: Enterprise Software Solutions
+  icon: bi bi-building
+  description: Integrated software systems that support organisational operations, administration and information management.
+  link: /web-solutions/
+
+- group: core
+  title: Business Process Automation
+  icon: bi bi-diagram-3
+  description: Technology solutions that help streamline workflows, reduce repetitive tasks and improve information handling.
+  link: /web-solutions/
+
+- group: core
+  title: Mobile Application Development
   icon: bi bi-phone
-  description: We develop cross-platform mobile apps for business and scientific purposes.
-  link: /mobile-application-development
-- title: Product Development
-  icon: bi bi-bicycle
-  description: We offer services in the research and development of electronic and mechanical products.
-  link: /product-development
+  description: Cross-platform mobile applications using Apache Cordova and Progressive Web Application technologies.
+  link: /mobile-application-development/
+
+- group: supporting
+  title: Product Development Consultancy
+  icon: bi bi-lightbulb
+  description: Practical guidance on product concepts, feasibility considerations, engineering requirements and development planning.
+  link: /product-development/

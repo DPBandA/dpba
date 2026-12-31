@@ -4,62 +4,118 @@ title: Software & Technology Solutions in Jamaica | DPB&A
 description: DPB&A develops professional websites, custom web applications and enterprise software solutions for businesses and organisations in Jamaica and the Caribbean.
 ---
 
-<main>
-    <section class="introduction">
-        <div class="intro-section container">
-            <div class="intro-text">           
+<main class="dpba-home">
+
+    <!-- HERO -->
+    <section class="dpba-home-hero">
+        <div class="container dpba-home-hero-inner">
+            <div class="dpba-home-hero-content">
+                <p class="dpba-home-eyebrow">D P Bennett &amp; Associates Ltd.</p>
                 <h1>Software and Technology Solutions for Businesses and Organisations</h1>
-                <p class="description">
-                    D P Bennett & Associates Ltd. develops practical software and technology solutions that help businesses and organisations improve operations, manage information and achieve their objectives.
+                <p class="dpba-home-lead">
+                    DPB&amp;A designs and develops websites, business applications
+                    and enterprise software that help organisations streamline
+                    operations, manage information and improve the way they work.
                 </p>
-                <a href="/contact" class="btn">Contact Us</a>
-            </div>
-            <div class="jmts">
-                <div class="centred">                    
-                    <h2>Introducing JMTS</h2>                    
-                    <p class="description">
-                        The Job Management & Tracking System (JMTS) version 6.0.
-                    </p>
-                    <a href="/jmts" class="btn">Get started</a>
+                <div class="dpba-home-actions">
+                    <a href="/contact" class="btn">Discuss Your Project</a>
+                    <a href="#services" class="dpba-home-secondary-link">Explore Our Services</a>
                 </div>
-            </div>                    
-        </div>        
-    </section>
-    <section class="growth container">
-        <div class="info">            
-            <p class="tag-line"><span id="services">Services</span></p>            
-            <div class="services">
-                {% for service in site.data.services %}
-                <div>
-                    <p class="icon">
-                        <a href="{{service.link}}"><i class="{{service.icon}}"></i></a>
-                    </p>
-                    <p class="title">
-                        <a href="{{service.link}}">{{service.title}}</a>
-                    </p>
-                    <p class="description">
-                        {{service.description}}
-                    </p>
-                </div>                
-                {% endfor %}                
-            </div>
-            <p class="tag-line"  id="products"><span id="products">Products</span></p>   
-            <div class="products">
-                {% for product in site.data.products %}
-                <div>
-                    <p class="icon">
-                        <a href="{{product.link}}"><i class="{{product.icon}}"></i></a>
-                    </p>
-                    <p class="title">
-                        <a href="{{product.link}}">{{product.name}}</a>
-                    </p>
-                    <p class="description">
-                        {{product.description}}                        
-                    </p>
-                    <a href="{{product.link}}" class="btn">Get details</a>
-                </div>
-                {% endfor %}                
             </div>
         </div>
     </section>
+
+    <!-- CORE SERVICES -->
+    <section class="dpba-home-section dpba-home-services" id="services">
+        <div class="container">
+            <div class="dpba-home-section-heading">
+                <p class="dpba-home-eyebrow">What We Do</p>
+                <h2>Software and Technology Services</h2>
+                <p>
+                    We develop practical digital solutions around the needs,
+                    processes and objectives of businesses and organisations.
+                </p>
+            </div>
+
+            <div class="dpba-home-service-grid">
+                {% for service in site.data.services %}
+                {% if service.group == 'core' %}
+                <article class="dpba-home-service-card">
+                    <div class="dpba-home-service-icon" aria-hidden="true">
+                        <i class="{{ service.icon }}"></i>
+                    </div>
+                    <h3>{{ service.title }}</h3>
+                    <p>{{ service.description }}</p>
+                    <a href="{{ service.link | relative_url }}" class="dpba-home-card-link">
+                        Explore service <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </article>
+                {% endif %}
+                {% endfor %}
+            </div>
+
+            <div class="dpba-home-supporting">
+                <div>
+                    <p class="dpba-home-eyebrow">Additional Expertise</p>
+                    <h3>Product Development Consultancy</h3>
+                    {% for service in site.data.services %}
+                    {% if service.group == 'supporting' %}
+                    <p>{{ service.description }}</p>
+                    <a href="{{ service.link | relative_url }}" class="dpba-home-card-link">
+                        Explore consultancy services <span aria-hidden="true">&rarr;</span>
+                    </a>
+                    {% endif %}
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JMTS FLAGSHIP PRODUCT -->
+    <section class="dpba-home-jmts-section" id="products">
+        <div class="container">
+            {% for product in site.data.products %}
+            <div class="dpba-home-jmts-panel">
+                <div class="dpba-home-jmts-content">
+                    <p class="dpba-home-eyebrow">{{ product.category }}</p>
+                    <h2>{{ product.name }}</h2>
+                    <p class="dpba-home-jmts-version">{{ product.short_name }}</p>
+                    <p>{{ product.description }}</p>
+
+                    <h3>Key Functional Areas</h3>
+                    <ul class="dpba-home-capabilities">
+                        {% for capability in product.capabilities %}
+                        <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> {{ capability }}</li>
+                        {% endfor %}
+                    </ul>
+
+                    <div class="dpba-home-actions">
+                        <a href="{{ product.link | relative_url }}" class="btn">Discover JMTS</a>
+                        <a href="{{ product.documentation_link | relative_url }}"
+                           class="dpba-home-secondary-link">View Documentation</a>
+                    </div>
+                </div>
+                <div class="dpba-home-jmts-aside" aria-hidden="true">
+                    <i class="bi bi-gear-wide-connected"></i>
+                    <span>JMTS 6.0</span>
+                    <small>Job Management &amp; Tracking System</small>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="dpba-home-contact">
+        <div class="container">
+            <p class="dpba-home-eyebrow">Let's Talk</p>
+            <h2>Have a Project or Operational Challenge?</h2>
+            <p>
+                Tell us what you want to achieve. We can discuss your requirements
+                and explore an appropriate software or technology solution.
+            </p>
+            <a href="/contact" class="btn">Contact DPB&amp;A</a>
+        </div>
+    </section>
+
 </main>

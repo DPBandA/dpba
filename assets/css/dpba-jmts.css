@@ -349,3 +349,490 @@
         font-size: 16px;
     }
 }
+
+/* =========================================================
+   JMTS 6.0 PRODUCT LANDING PAGE — PHASE 5
+   ========================================================= */
+
+.dpba-jmts-site .dpba-jmts-product {
+    overflow: hidden;
+}
+
+.dpba-jmts-site .dpba-jmts-product h1,
+.dpba-jmts-site .dpba-jmts-product h2,
+.dpba-jmts-site .dpba-jmts-product h3 {
+    color: var(--jmts-navy);
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.dpba-jmts-site .dpba-jmts-product p {
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+.dpba-jmts-site .dpba-jmts-hero {
+    position: relative;
+    padding: 90px 0 88px;
+    color: #ffffff;
+    background:
+        radial-gradient(circle at 85% 15%, rgba(18, 168, 157, 0.22), transparent 32%),
+        linear-gradient(120deg, #102746 0%, #174c7e 100%);
+}
+
+.dpba-jmts-site .dpba-jmts-hero-inner {
+    position: relative;
+    z-index: 1;
+}
+
+.dpba-jmts-site .dpba-jmts-hero-copy {
+    max-width: 850px;
+}
+
+.dpba-jmts-site .dpba-jmts-eyebrow,
+.dpba-jmts-site .dpba-jmts-section-eyebrow {
+    margin: 0 0 16px;
+    color: var(--jmts-teal);
+    font-size: 14px !important;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.dpba-jmts-site .dpba-jmts-hero h1 {
+    max-width: 800px;
+    margin: 0 0 22px;
+    color: #ffffff;
+    font-size: clamp(36px, 4.5vw, 54px);
+    font-weight: 700;
+    line-height: 1.14;
+}
+
+.dpba-jmts-site .dpba-jmts-hero .dpba-jmts-hero-lead {
+    max-width: 760px;
+    margin: 0;
+    color: #e6edf5;
+    font-size: clamp(18px, 1.8vw, 20px);
+    line-height: 1.75;
+}
+
+.dpba-jmts-site .dpba-jmts-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.dpba-jmts-site .dpba-jmts-button {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    font-size: 16.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease,
+                border-color 0.2s ease, transform 0.2s ease;
+}
+
+.dpba-jmts-site .dpba-jmts-button:hover {
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+.dpba-jmts-site .dpba-jmts-button-primary {
+    border-color: var(--jmts-teal);
+    background: var(--jmts-teal);
+    color: #ffffff;
+}
+
+.dpba-jmts-site .dpba-jmts-button-primary:hover {
+    border-color: #0e8e85;
+    background: #0e8e85;
+    color: #ffffff;
+}
+
+.dpba-jmts-site .dpba-jmts-button-secondary {
+    border-color: rgba(255, 255, 255, 0.75);
+    background: transparent;
+    color: #ffffff;
+}
+
+.dpba-jmts-site .dpba-jmts-button-secondary:hover {
+    background: #ffffff;
+    color: var(--jmts-navy);
+}
+
+.dpba-jmts-site .dpba-jmts-version-note {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin: 28px 0 0;
+    color: #d5e2ef;
+    font-size: 14px !important;
+}
+
+.dpba-jmts-site .dpba-jmts-version-note strong {
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.dpba-jmts-site .dpba-jmts-intro-section {
+    padding: 76px 0 35px;
+    text-align: center;
+}
+
+.dpba-jmts-site .dpba-jmts-narrow {
+    max-width: 900px;
+}
+
+.dpba-jmts-site .dpba-jmts-product .dpba-jmts-intro-section h2,
+.dpba-jmts-site .dpba-jmts-product .dpba-jmts-benefits-heading h2,
+.dpba-jmts-site .dpba-jmts-product .dpba-jmts-documentation-copy h2,
+.dpba-jmts-site .dpba-jmts-product .dpba-jmts-contact-panel h2 {
+    margin: 0 0 18px;
+    font-size: clamp(27px, 3vw, 36px);
+}
+
+.dpba-jmts-site .dpba-jmts-section-lead {
+    max-width: 790px;
+    margin: 0 auto;
+    color: var(--jmts-muted);
+    font-size: 18px !important;
+}
+
+.dpba-jmts-site .dpba-jmts-capabilities-section {
+    padding: 30px 0 85px;
+}
+
+.dpba-jmts-site .dpba-jmts-capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.dpba-jmts-site .dpba-jmts-capability-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    padding: 27px 24px 25px;
+    border: 1px solid var(--jmts-border);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 7px 24px rgba(16, 39, 70, 0.055);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease,
+                transform 0.2s ease;
+}
+
+.dpba-jmts-site .dpba-jmts-capability-card:hover {
+    border-color: rgba(18, 168, 157, 0.55);
+    box-shadow: 0 12px 30px rgba(16, 39, 70, 0.10);
+    transform: translateY(-3px);
+}
+
+.dpba-jmts-site .dpba-jmts-capability-number {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: var(--jmts-teal);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.dpba-jmts-site .dpba-jmts-capability-card h3 {
+    min-height: 52px;
+    margin: 0 0 13px;
+    font-size: 19px;
+}
+
+.dpba-jmts-site .dpba-jmts-capability-card p {
+    flex: 1;
+    margin: 0 0 20px;
+    color: var(--jmts-muted);
+    font-size: 16px;
+}
+
+.dpba-jmts-site .dpba-jmts-capability-card a {
+    color: var(--jmts-blue);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.dpba-jmts-site .dpba-jmts-capability-card a span {
+    margin-left: 4px;
+    color: var(--jmts-teal);
+}
+
+.dpba-jmts-site .dpba-jmts-capability-card a:hover {
+    color: var(--jmts-teal);
+    text-decoration: underline;
+}
+
+.dpba-jmts-site .dpba-jmts-benefits-section {
+    padding: 78px 0;
+    background: var(--jmts-surface);
+}
+
+.dpba-jmts-site .dpba-jmts-benefits-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.dpba-jmts-site .dpba-jmts-benefits-heading > p:last-child {
+    color: var(--jmts-muted);
+}
+
+.dpba-jmts-site .dpba-jmts-benefits-list {
+    display: grid;
+    gap: 24px;
+}
+
+.dpba-jmts-site .dpba-jmts-benefits-list article {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.dpba-jmts-site .dpba-jmts-benefit-mark {
+    display: inline-flex;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(18, 168, 157, 0.12);
+    color: #087f77;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.dpba-jmts-site .dpba-jmts-benefits-list h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.dpba-jmts-site .dpba-jmts-benefits-list p {
+    margin: 0;
+    color: var(--jmts-muted);
+    font-size: 16px;
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-section {
+    padding: 80px 0;
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-panel {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 50px;
+    align-items: center;
+    padding: 44px;
+    border: 1px solid var(--jmts-border);
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 30px rgba(16, 39, 70, 0.06);
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-copy > p:not(.dpba-jmts-section-eyebrow) {
+    max-width: 650px;
+    margin-bottom: 24px;
+    color: var(--jmts-muted);
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-links {
+    padding: 25px;
+    border-radius: 9px;
+    background: var(--jmts-surface);
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-links h3 {
+    margin: 0 0 16px;
+    font-size: 18px;
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-links ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-links li + li {
+    border-top: 1px solid var(--jmts-border);
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-links a {
+    display: block;
+    padding: 11px 0;
+    color: var(--jmts-blue);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.dpba-jmts-site .dpba-jmts-documentation-links a:hover {
+    color: var(--jmts-teal);
+    text-decoration: underline;
+}
+
+.dpba-jmts-site .dpba-jmts-contact-section {
+    padding: 0 0 85px;
+}
+
+.dpba-jmts-site .dpba-jmts-contact-panel {
+    padding: 55px 35px;
+    border-radius: 12px;
+    background: linear-gradient(115deg, #102746, #174c7e);
+    color: #ffffff;
+    text-align: center;
+}
+
+.dpba-jmts-site .dpba-jmts-contact-panel h2 {
+    max-width: 760px;
+    margin-right: auto;
+    margin-left: auto;
+    color: #ffffff;
+}
+
+.dpba-jmts-site .dpba-jmts-contact-panel > p:not(.dpba-jmts-section-eyebrow) {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #e1eaf3;
+}
+
+.dpba-jmts-site .dpba-jmts-button-light {
+    border-color: #ffffff;
+    background: #ffffff;
+    color: var(--jmts-navy);
+}
+
+.dpba-jmts-site .dpba-jmts-button-light:hover {
+    border-color: var(--jmts-teal);
+    background: var(--jmts-teal);
+    color: #ffffff;
+}
+
+.dpba-jmts-site .dpba-jmts-product a:focus-visible {
+    outline: 3px solid var(--jmts-teal);
+    outline-offset: 4px;
+}
+
+@media (max-width: 991.98px) {
+    .dpba-jmts-site .dpba-jmts-capabilities-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dpba-jmts-site .dpba-jmts-benefits-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-documentation-panel {
+        gap: 30px;
+        padding: 34px;
+    }
+}
+
+@media (max-width: 600px) {
+    .dpba-jmts-site .dpba-jmts-hero {
+        padding: 65px 0;
+    }
+
+    .dpba-jmts-site .dpba-jmts-hero h1 {
+        font-size: 35px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-hero .dpba-jmts-hero-lead {
+        font-size: 17px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .dpba-jmts-site .dpba-jmts-button {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-version-note {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-intro-section {
+        padding: 58px 0 25px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-product p {
+        font-size: 16px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-section-lead {
+        font-size: 17px !important;
+    }
+
+    .dpba-jmts-site .dpba-jmts-capabilities-section {
+        padding: 25px 0 60px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-capabilities-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-capability-card {
+        padding: 23px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-capability-card h3 {
+        min-height: 0;
+    }
+
+    .dpba-jmts-site .dpba-jmts-benefits-section,
+    .dpba-jmts-site .dpba-jmts-documentation-section {
+        padding: 58px 0;
+    }
+
+    .dpba-jmts-site .dpba-jmts-documentation-panel {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 25px 20px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-documentation-links {
+        padding: 20px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-contact-section {
+        padding-bottom: 60px;
+    }
+
+    .dpba-jmts-site .dpba-jmts-contact-panel {
+        padding: 40px 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dpba-jmts-site .dpba-jmts-button,
+    .dpba-jmts-site .dpba-jmts-capability-card {
+        transition: none;
+    }
+
+    .dpba-jmts-site .dpba-jmts-button:hover,
+    .dpba-jmts-site .dpba-jmts-capability-card:hover {
+        transform: none;
+    }
+}

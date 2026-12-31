@@ -484,6 +484,10 @@
     font-size: 15px;
 }
 
+.dpba-jmts-site .dpba-jmts-version-note span {
+    color: #e6edf5;
+}
+
 .dpba-jmts-site .dpba-jmts-intro-section {
     padding: 76px 0 35px;
     text-align: center;

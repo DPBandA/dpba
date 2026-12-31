@@ -281,17 +281,41 @@
 
 @media (max-width: 1100px) {
     .dpba-site .dpba-nav {
-        flex-wrap: wrap;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        column-gap: 1rem;
+        row-gap: 0;
         padding-block: 1.2rem;
+    }
+
+    .dpba-site .dpba-brand {
+        min-width: 0;
+        gap: 0.8rem;
+    }
+
+    .dpba-site .dpba-brand-text {
+        min-width: 0;
+    }
+
+    .dpba-site .dpba-brand-name {
+        font-size: clamp(14px, 4vw, 19px);
+    }
+
+    .dpba-site .dpba-brand-subtitle {
+        font-size: clamp(10px, 2.7vw, 13px);
     }
 
     .dpba-site .dpba-nav-toggle {
         display: flex;
+        width: 2.75rem;
+        height: 2.75rem;
+        flex: 0 0 2.75rem;
+        padding: 0.55rem;
     }
 
     .dpba-site .dpba-primary-navigation {
         display: none;
-        flex-basis: 100%;
+        grid-column: 1 / -1;
         width: 100%;
         padding-block: 1rem;
         border-top: 1px solid var(--dpba-border);

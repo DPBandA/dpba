@@ -22,7 +22,8 @@
 /* Header */
 
 .dpba-jmts-site .dpba-jmts-header {
-    position: relative;
+    position: sticky;
+    top: 0;
     z-index: 1000;
     background: #ffffff;
     border-bottom: 1px solid var(--jmts-border);
